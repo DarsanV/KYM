@@ -1,4 +1,4 @@
-# Expense Tracker
+# Know Your Money
 
 A simple and clean Expense Tracker built with React JS, Tailwind CSS, and Recharts.
 
@@ -20,7 +20,7 @@ A simple and clean Expense Tracker built with React JS, Tailwind CSS, and Rechar
 
 2. **Start development server:**
    ```bash
-   npm start
+   npm start (or) npm run dev
    ```
 
 3. **Open in browser:**
